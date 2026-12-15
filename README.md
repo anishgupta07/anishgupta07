@@ -1,7 +1,5 @@
 <!-- ANISH GUPTA | AI ENGINEERING PROFILE -->
 <div align="center">
-  <h1>Anish Gupta</h1>
-  <p><strong>AI Engineering &amp; Backend Development</strong></p>
   <img src="assets/neural-hero.gif" width="100%" alt="Anish Gupta — AI and Backend Developer. Animated neural network." />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=19&amp;pause=1200&amp;color=67E8F9&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Building+LLM-powered+applications;Exploring+Agentic+AI+%26+RAG;Engineering+reliable+backend+systems;Solving+problems%2C+one+commit+at+a+time" />
@@ -17,17 +15,15 @@
 
 <hr/>
 
-<h2>01 · About Me</h2>
+## `$ whoami`
 
-<p>I'm pursuing a B.Tech in Electronics &amp; Computer Science at <strong>Ramdeobaba University</strong>, with a focus on AI engineering and backend development. I build intelligent applications and explore the engineering that makes them reliable, scalable and useful.</p>
+I'm pursuing a B.Tech in Electronics & Computer Science at **Ramdeobaba University**, with a focus on AI engineering and backend development. I build intelligent applications and explore the engineering that makes them reliable, scalable and useful.
 
-<ul>
-<li><strong>Building:</strong> Multimodal AI applications, adaptive RAG pipelines and backend services.</li>
-<li><strong>Exploring:</strong> MCP, LLM evaluations, observability and scalable AI systems.</li>
-<li><strong>Problem solving:</strong> Data structures and algorithms in Java, with consistent LeetCode practice.</li>
-</ul>
+- **Building:** Multimodal AI applications, adaptive RAG pipelines and backend services.
+- **Exploring:** MCP, LLM evaluations, observability and scalable AI systems.
+- **Problem solving:** Data structures and algorithms in Java, with consistent LeetCode practice.
 
-## 02 · Tech Stack
+## `$ cat tech-stack`
 
 <table>
 <tr>
@@ -90,12 +86,12 @@
 </tr>
 </table>
 
-<h2>03 · Featured Projects</h2>
+## `$ ls ~/projects`
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
-<h3> NotesGen AI </h3>
+<h3>NotesGen AI</h3>
 <img src="https://img.shields.io/badge/MULTIMODAL%20GENERATIVE%20AI-0E7490?style=flat-square" alt="MULTIMODAL GENERATIVE AI" />
 <p>Turns educational lectures into structured notes, visual explanations, revision material, practice quizzes and grounded tutoring.</p>
 <p><b>Engineering highlights</b></p>
@@ -106,10 +102,10 @@
 <li>AI evaluations and guardrails</li>
 </ul>
 <p><code>Gemini</code> <code>Groq</code> <code>FastAPI</code> <code>React</code> <code>LangSmith</code></p>
-<a href="https://github.com/anishgupta07/NotesGen_AI"><img src="https://img.shields.io/badge/View_repository-242938?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View 📚 NotesGen AI 2.0 repository" /></a>
+<a href="https://github.com/anishgupta07/NotesGen_AI"><img src="https://img.shields.io/badge/View_repository-242938?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View NotesGen AI 2.0 repository" /></a>
 </td>
 <td width="50%" valign="top">
-<h3> Waymark Adaptive RAG</h3>
+<h3>Waymark Adaptive RAG</h3>
 <img src="https://img.shields.io/badge/AGENTIC%20AI%20%26%20RETRIEVAL-7559D1?style=flat-square" alt="AGENTIC AI &amp; RETRIEVAL" />
 <p>Adaptive retrieval engine with query routing, hybrid search, corrective retrieval and answer verification.</p>
 <p><b>Engineering highlights</b></p>
@@ -120,12 +116,12 @@
 <li>Real-time SSE streaming</li>
 </ul>
 <p><code>LangGraph</code> <code>Groq</code> <code>FAISS</code> <code>BM25</code> <code>FastAPI</code></p>
-<a href="https://github.com/anishgupta07/waymark-adaptive-rag"><img src="https://img.shields.io/badge/View_repository-242938?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View 🧠 Waymark Adaptive RAG repository" /></a>
+<a href="https://github.com/anishgupta07/waymark-adaptive-rag"><img src="https://img.shields.io/badge/View_repository-242938?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View Waymark Adaptive RAG repository" /></a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3> CareerAI</h3>
+<h3>CareerAI</h3>
 <img src="https://img.shields.io/badge/FULL--STACK%20AI%20APPLICATION-2563EB?style=flat-square" alt="FULL-STACK AI APPLICATION" />
 <p>AI-powered career guidance platform with personalized learning roadmaps and ATS resume analysis.</p>
 <p><b>Engineering highlights</b></p>
@@ -136,10 +132,10 @@
 <li>Native Android architecture</li>
 </ul>
 <p><code>Spring Boot</code> <code>Spring AI</code> <code>Gemini</code> <code>Kotlin</code> <code>PostgreSQL</code></p>
-<a href="https://github.com/anishgupta07/CareerAI-app"><img src="https://img.shields.io/badge/View_repository-242938?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View 🚀 CareerAI repository" /></a>
+<a href="https://github.com/anishgupta07/CareerAI-app"><img src="https://img.shields.io/badge/View_repository-242938?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View CareerAI repository" /></a>
 </td>
 <td width="50%" valign="top">
-<h3> CineBook</h3>
+<h3>CineBook</h3>
 <img src="https://img.shields.io/badge/CONCURRENT%20BACKEND%20SYSTEM-9F456B?style=flat-square" alt="CONCURRENT BACKEND SYSTEM" />
 <p>Seat reservation backend designed to prevent conflicting bookings under simultaneous requests.</p>
 <p><b>Engineering highlights</b></p>
@@ -150,43 +146,32 @@
 <li>Transaction management</li>
 </ul>
 <p><code>Java</code> <code>Spring Boot</code> <code>Redis</code> <code>PostgreSQL</code> <code>Docker</code></p>
-<a href="https://github.com/anishgupta07/CineBook-Seat-Booking-System-"><img src="https://img.shields.io/badge/View_repository-242938?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View 🎟️ CineBook repository" /></a>
+<a href="https://github.com/anishgupta07/CineBook-Seat-Booking-System-"><img src="https://img.shields.io/badge/View_repository-242938?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View CineBook repository" /></a>
 </td>
 </tr>
 </table>
 
-<h2 align="left">04 · Engineering Focus</h2>
+## `$ cat engineering-focus`
 
-<p>
-  Building intelligent applications with attention to reliability, latency, and quality.
-</p>
+Building intelligent applications with attention to reliability, latency, and quality.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3> Applied in Projects</h3>
-      <ul>
-        <li><b>Adaptive RAG</b> and hybrid retrieval pipelines</li>
-        <li><b>AI guardrails</b>, provider fallbacks, and evaluation-aware workflows</li>
-        <li><b>Caching</b>, <b>rate limiting</b>, and <b>database locking</b></li>
-        <li><b>JWT auth</b>, REST APIs, and backend architecture</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3> Currently Exploring</h3>
-      <ul>
-        <li><b>MCP</b> and tool integration patterns</li>
-        <li><b>Systematic LLM evaluation</b> and observability</li>
-        <li><b>Scalability</b> and distributed systems design</li>
-        <li><b>Production-grade AI engineering</b> beyond demos</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+**🚀 Applied in Projects**
 
-<p><i>Focused on building AI systems that are not only useful, but also reliable and production-aware.</i></p>
+- **Adaptive RAG** and hybrid retrieval pipelines
+- **AI guardrails**, provider fallbacks, and evaluation-aware workflows
+- **Caching**, **rate limiting**, and **database locking**
+- **JWT auth**, REST APIs, and backend architecture
 
-<h2>05 · GitHub Analytics</h2>
+**🔭 Currently Exploring**
+
+- **MCP** and tool integration patterns
+- **Systematic LLM evaluation** and observability
+- **Scalability** and distributed systems design
+- **Production-grade AI engineering** beyond demos
+
+*Focused on building AI systems that are not only useful, but also reliable and production-aware.*
+
+## `$ git log --stat`
 
 <div align="center">
   <img width="48%" src="https://github-stats-extended.vercel.app/api?username=anishgupta07&amp;show_icons=true&amp;theme=transparent&amp;hide_border=false&amp;border_color=334155&amp;title_color=22B8CF&amp;icon_color=8B8CF8" alt="GitHub statistics" />
@@ -195,7 +180,7 @@
   <img width="70%" src="https://streak-stats.demolab.com/?user=anishgupta07&amp;theme=github-dark-blue&amp;background=0B1220&amp;border=334155&amp;ring=43E6DD&amp;fire=A78BFA&amp;currStreakLabel=43E6DD" alt="GitHub contribution streak" />
 </div>
 
-<h2>06 · Contribution Animation</h2>
+## `$ ./snake --contributions`
 
 <div align="center">
   <picture>
@@ -205,7 +190,7 @@
   </picture>
 </div>
 
-<h2 align="left">07 · Problem Solving</h2>
+## `$ ./leetcode --stats`
 
 <div align="center">
 
